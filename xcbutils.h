@@ -9,7 +9,6 @@
 
 #include <xcb/composite.h>
 #include <xcb/damage.h>
-#include <xcb/randr.h>
 #include <xcb/shm.h>
 #include <xcb/xcb.h>
 #include <xcb/xcb_atom.h>
@@ -18,7 +17,7 @@
 #include <QGuiApplication>
 #include <QList>
 
-#include "../c_ptr.h"
+#include "c_ptr.h"
 #include <X11/Xlib.h>
 
 /** XEMBED messages */

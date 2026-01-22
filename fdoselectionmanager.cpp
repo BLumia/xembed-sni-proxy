@@ -18,7 +18,7 @@
 #include <xcb/xcb_atom.h>
 #include <xcb/xcb_event.h>
 
-#include "../c_ptr.h"
+#include "c_ptr.h"
 #include "sniproxy.h"
 #include "xcbutils.h"
 

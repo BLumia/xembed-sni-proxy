@@ -1,18 +1,18 @@
-## Note
+## XEmbed SNI Proxy
 
-This project is modified from KDE's xembed-sni-proxy project, extracted from plasma-workspace.
+> [!NOTE]
+> This project is modified from KDE's xembed-sni-proxy project, extracted from plasma-workspace for standalone usage or testing purpose.
+> Patches are welcome and if it address a bug, please consider also submit it to upstream (plasma-workspace) as well.
 
-##XEmbed SNI Proxy
+The goal of this project is to convert xembed system trays to SNI tray.
 
-The goal of this project is to make xembed system trays available in Plasma.
+This is to allow legacy apps (xchat, pidgin, tuxguitar) etc. system trays[^1] available in Plasma which only supports StatusNotifierItem [^2].
 
-This is to allow legacy apps (xchat, pidgin, tuxguitar) etc. system trays[1] available in Plasma which only supports StatusNotifierItem [2].
-
-Ideally we also want this to work in an xwayland session, making X system tray icons available even when plasmashell only has a wayland connection.
+Ideally we also want this to work in an xwayland session, making X system tray icons available even when your DE only has a wayland connection.
 
 This project should be portable onto all other DEs that speak SNI.
 
-##How it works (in theory)
+## How it works (in theory)
 
 * We register a window as a system tray container
 * We render embedded windows composited offscreen
@@ -22,7 +22,7 @@ This project should be portable onto all other DEs that speak SNI.
 
 There are a few extra hacks in the real code to deal with some toolkits being awkward.
 
-##Build instructions
+## Build instructions
 
     cmake .
     make
@@ -30,5 +30,5 @@ There are a few extra hacks in the real code to deal with some toolkits being aw
 
 After building, run `xembedsniproxy`.
 
-[1] http://standards.freedesktop.org/systemtray-spec/systemtray-spec-latest.html
-[2] http://www.freedesktop.org/wiki/Specifications/StatusNotifierItem/
+[^1]: http://standards.freedesktop.org/systemtray-spec/systemtray-spec-latest.html
+[^2]: http://www.freedesktop.org/wiki/Specifications/StatusNotifierItem/
