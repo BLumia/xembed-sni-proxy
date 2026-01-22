@@ -15,7 +15,7 @@ include(ECMConfiguredInstall)
 
 find_package(KF6WindowSystem 6.6 REQUIRED)
 
-pkg_check_modules(X11 REQUIRED IMPORTED_TARGET x11 xcb xcb-image xcb-damage xcb-composite xcb-xfixes xcb-util xcb-shape xtst xcb-xtest xcb-res xcb-ewmh xrandr)
+pkg_check_modules(X11 REQUIRED IMPORTED_TARGET x11 xcb xcb-image xcb-damage xcb-composite xcb-xfixes xcb-util xcb-shape xtst xcb-xtest xcb-res xcb-ewmh)
 
 set(XEMBED_SNI_PROXY_SOURCES
     main.cpp
